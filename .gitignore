@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+
+# Database / caches
+chroma_db/
+
+# Jupyter notebooks checkpoints
+*.ipynb_checkpoints
+
+# Other unnecessary files
+*.log
